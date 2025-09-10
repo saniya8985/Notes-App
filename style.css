@@ -1,0 +1,80 @@
+body{
+    background-image:url("imges/background_img.png"); 
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-attachment:scroll;
+
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family:'poppins',sans-serif;
+}
+
+.container{
+
+    min-height: 100vh;
+    padding-top: 4%;
+    padding-left: 16%;
+}
+
+.container h1{
+    display: flex;
+    align-items: center;
+    font-size: 35px;
+    font-weight: 600;
+    font-family: cursive;
+    color: #031c5b;
+    
+}
+
+.container h1 img{
+    width: 65px;
+    margin-right: 15px;
+}
+
+.container button{
+    display: flex;
+    align-items: center;
+    background: linear-gradient(55deg,#e4ce03 , #f00e43);
+    color: rgb(70, 4, 78);
+    font-size: 17.5px;
+    outline: 0;
+    border: 0;
+    border-radius: 40px;
+    padding: 15px 25px;
+    margin: 29px 0 20px;
+    cursor: pointer;
+    font-family: "Gill Sans", sans-serif;
+    box-shadow:10px 10px 15px #a30606;
+    font-weight: 545;
+    
+}
+.container button img{
+    width: 27px;
+    margin-right: 10px;
+}
+
+.input-box{
+    position: relative;
+    width: 100%;
+    max-width: 550px;
+    min-height: 150px;
+    color: #4e2203;
+    padding: 22px;
+    margin: 20px 0;
+    outline:none;
+    border-radius: 8px;
+    box-shadow: 10px 10px 15px #690130;
+    background:rgb(230, 212, 214);
+
+}
+
+.input-box img{
+    width: 28px;
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    cursor: pointer;
+}
